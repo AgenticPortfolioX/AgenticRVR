@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-11-23-agent-password-no-job-description",
+    "title": "The Agent Has Your Password and No Job Description",
+    "date": "2026-11-23",
+    "description": "A new hire gets four things a typical AI agent never gets: a written scope, a spending ceiling, a countersignature, and a way to be fired. Here is what scoped authority actually contains, why an agent is not a legal entity, and the one job title every business deploying agents now needs.",
+    "category": "Agentic Workflows",
+    "author": "Agentic",
+    "tags": [],
+    "excerpt": "A new hire gets four things a typical AI agent never gets: a written scope, a spending ceiling, a countersignature, and a way to be fired. Here is what scoped authority actually contains, why an agent is not a legal entity, and the one job title every business deploying agents now needs.",
+    "image": "/blog/2026-11-23-agent-password-no-job-description/feature_image.png",
+    "path": "/blog/2026-11-23-agent-password-no-job-description/final.md",
+    "schema": "/blog/2026-11-23-agent-password-no-job-description/sdira_compliance_schema.json"
+  },
+  {
     "id": "2026-11-19-garbage-in-immutable-out-oracle-problem",
     "title": "Garbage In, Immutable Out: Where the Facts in a Verified Record Actually Come From",
     "date": "2026-11-19",

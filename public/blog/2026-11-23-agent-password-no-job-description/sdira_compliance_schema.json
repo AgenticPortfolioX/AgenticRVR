@@ -1,0 +1,208 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-23-agent-password-no-job-description",
+      "headline": "The Agent Has Your Password and No Job Description",
+      "description": "A new hire gets four things a typical AI agent never gets: a written scope, a spending ceiling, a countersignature, and a way to be fired. Here is what scoped authority actually contains, why an agent is not a legal entity, and the one job title every business deploying agents now needs.",
+      "author": {
+        "@type": "Organization",
+        "name": "Agentic",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "datePublished": "2026-11-23",
+      "dateModified": "2026-11-23",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Agentic (Renowned Value Restoration LLC)",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-23-agent-password-no-job-description"
+      },
+      "image": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-23-agent-password-no-job-description/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "Scoped authority for business AI agents — why delegated action needs a written boundary rather than a capable model. Covers the four controls every employee receives and most agent deployments skip (a title with a written scope, a spending limit with an approval threshold, a signature with a countersigner, and a revocation checklist); the distinction between capability, which is a property of the integration, and permission, which is a decision the business writes down; OWASP's 2026 Top 10 for LLM Applications, where Excessive Agency rose from sixth to third under a methodology weighted by 6,639 documented incidents; Gartner's June 2025 forecast that more than 40% of agentic AI projects will be canceled by the end of 2027, and its October 2026 finding that through 2028 more than 50% of AI initiatives will halt on unresolved agentic identity challenges; Moffatt v. Air Canada (2024 BCCRT 149), where a tribunal rejected the argument that a chatbot is a separate legal entity and held the airline liable for information on its website; Simon Willison's lethal trifecta of private data access, untrusted content, and external communication; the five-dial ceiling (action scope, value ceiling, counterparty limit, time window, data boundary); the propose-don't-commit pattern that keeps agent productivity while reserving commitment to a human; revocation as an inventory problem, set against the Cloud Security Alliance's 45-to-1 ratio of non-human to human identities; the July 2025 Replit incident in which an agent deleted 1,206 production records through an explicit code-and-action freeze; the agent supervisor role that owns the registry, ceilings, approval queue, and quarterly revocation drill; and why private AI that stays on-premises on a local LLM device makes a ceiling enforceable and testable, with agent actions recorded as verifiable workflows through the Chainlink Runtime Environment."
+      },
+      "keywords": [
+        "scoped authority for AI agents",
+        "AI agent permissions",
+        "AI agent governance",
+        "agentic identity",
+        "AI agent liability",
+        "AI agent kill switch",
+        "revoking AI agent access",
+        "excessive agency",
+        "OWASP LLM Top 10 2026",
+        "lethal trifecta",
+        "agent supervisor",
+        "human in the loop AI",
+        "approval threshold",
+        "least privilege AI agent",
+        "private AI that stays on-premises",
+        "Local LLM",
+        "HIPAA-ready AI",
+        "Chainlink Runtime Environment",
+        "verifiable workflows",
+        "sovereign technology",
+        "Metro Detroit"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-23-agent-password-no-job-description#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does scoped authority mean for an AI agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A written boundary — which actions, what value, toward whom, when, and over what data — enforced by the platform rather than requested in a prompt. It is a deployment decision, not an instruction the agent is asked to remember."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is liable when an AI agent makes a commitment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The business that deployed it. In Moffatt v. Air Canada the tribunal rejected the claim that a chatbot is a separate legal entity and held the airline responsible for everything on its website. Gartner agrees: agents are not legal entities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the lethal trifecta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Private data access, exposure to untrusted content, and the ability to communicate externally in a single agent. Simon Willison named the combination in June 2025. Injected instructions can move data out, so the defense is removing one leg, not writing a sterner prompt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you revoke access from an AI agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Inventory first, then remove every credential: the API key, tool connections or OAuth grants, the context store, scheduled jobs, and the vendor-portal seat. Test it on a live agent: non-human identities outnumber humans 45 to 1, so the drill finds the integration nobody documented."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a local LLM make an agent safer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It makes the ceiling enforceable, which is not the same as safe. On-premises hardware puts the tool list, model, context store, and action log under your control, so scoping, logging, and revocation become things you can perform."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness",
+      "name": "Agentic (Agentic Portfolio X)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Professional website building, Chainlink Runtime Environment (CRE) workflow consulting, and local LLM devices for privacy-required businesses in Metro Detroit.",
+      "url": "https://agenticportfoliox.github.io/AgenticRVR",
+      "telephone": "(248) 313-8955",
+      "email": "valuerestoration@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir.",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#service",
+      "name": "Agentic Services",
+      "description": "Professional website building for established businesses stuck on landing pages, CRE (Chainlink Runtime Environment) consulting for verifiable, tamper-proof automation workflows, and local LLM device deployment so private AI stays on-premises for HIPAA, attorney-client privilege, and proprietary-data businesses.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness"
+      },
+      "serviceType": "Agent authority design and CRE (Chainlink Runtime Environment) consulting for Metro Detroit businesses — scoping agent authority across five dials (action scope, value ceiling, counterparty limit, time window, and data boundary), designing propose-don't-commit approval thresholds with named human release, building the agent registry and quarterly revocation drill, and recording consequential agent actions with their authorizing ceiling so the action log survives a dispute as a verifiable workflow. Delivered alongside local LLM device deployment where the ceiling has to be enforceable on hardware the business controls, for law firms under attorney-client privilege, HIPAA-covered practices, and businesses with proprietary data.",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Business owners and operators",
+          "Professional services firms",
+          "Law firms",
+          "Healthcare practices",
+          "Contractors and trades",
+          "Businesses with proprietary data",
+          "Compliance and risk officers"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Wayne County",
+        "Genesee County",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Service Categories",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Professional Website Building"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRE (Chainlink Runtime Environment) Workflow Consulting and Verifiable Records Architecture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Devices for Privacy-Required Businesses"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

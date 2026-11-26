@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-11-26-privilege-claim-ai-context-window",
+    "title": "Tools, Not Persons: What a Privilege Claim Needs When the Assistant Isn't a Person",
+    "date": "2026-11-26",
+    "description": "Two federal judges ruled on the same question on the same day and reached opposite answers. Here is what actually decides whether AI-generated material is privileged, the six artifacts that make a claim provable, and the retention clock nobody sets.",
+    "category": "Agentic Workflows",
+    "author": "Agentic",
+    "tags": [],
+    "excerpt": "Two federal judges ruled on the same question on the same day and reached opposite answers. Here is what actually decides whether AI-generated material is privileged, the six artifacts that make a claim provable, and the retention clock nobody sets.",
+    "image": "/blog/2026-11-26-privilege-claim-ai-context-window/feature_image.png",
+    "path": "/blog/2026-11-26-privilege-claim-ai-context-window/final.md",
+    "schema": "/blog/2026-11-26-privilege-claim-ai-context-window/sdira_compliance_schema.json"
+  },
+  {
     "id": "2026-11-23-agent-password-no-job-description",
     "title": "The Agent Has Your Password and No Job Description",
     "date": "2026-11-23",

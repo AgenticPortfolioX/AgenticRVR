@@ -1,0 +1,208 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-26-privilege-claim-ai-context-window",
+      "headline": "Tools, Not Persons: What a Privilege Claim Needs When the Assistant Isn't a Person",
+      "description": "Two federal judges ruled on the same question on the same day and reached opposite answers. Here is what actually decides whether AI-generated material is privileged, the six artifacts that make a claim provable, and the retention clock nobody sets.",
+      "author": {
+        "@type": "Organization",
+        "name": "Agentic",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Agentic (Renowned Value Restoration LLC)",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-26-privilege-claim-ai-context-window"
+      },
+      "image": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-26-privilege-claim-ai-context-window/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "Attorney-client privilege and work-product protection when client material passes through a generative AI tool — what a privilege claim requires when the assistant is not a person, and how retention schedules determine whether the claim can be proven. Covers Warner v. Gilbarco, Inc., No. 2:24-cv-12333, 2026 WL 373043 (E.D. Mich. Feb. 10, 2026), in which Magistrate Judge Anthony P. Patti held that generative AI programs are tools, not persons, and denied a motion to compel a pro se plaintiff's AI-use materials as work product; United States v. Heppner, No. 25 Cr. 503 (JSR), 2026 WL 436479 (S.D.N.Y. Feb. 17, 2026), in which Judge Jed S. Rakoff ordered production of AI-generated documents because the assistant was not an attorney and the consumer platform's terms permitted collection, training on, and third-party sharing of inputs, defeating any reasonable expectation of confidentiality, and because the client acted without counsel's direction; the three dials that separate the outcomes (counsel direction, vendor terms, provable record); United States v. Kovel, 296 F.2d 918 (2d Cir. 1961), on when a non-lawyer agent remains inside the privilege; ABA Formal Opinion 512 (July 29, 2024) on informed consent and why boilerplate engagement-letter consent is inadequate; the four vendor-term questions on training, retention, human review, and termination; the six workfile artifacts that make a claim provable (engagement letter AI clause, tool inventory, matter record, retention setting, privilege log line, supervision note); retention obligations including HIPAA documentation retention of six years under 45 CFR 164.316(b)(2)(i) and Michigan medical record retention of seven years, or fifteen years for the category added by 2023 PA 62, under MCL 333.16213 with written patient notice and authorization required before earlier destruction; why deletion in a cloud tenant is not proof of deletion while on-premises inference on a local LLM device makes deletion verifiable; and how anchoring a hash of each consequential action through CRE (Chainlink Runtime Environment) verifiable workflows turns an assertion into evidence."
+      },
+      "keywords": [
+        "AI attorney-client privilege",
+        "is AI chat privileged",
+        "AI privilege waiver",
+        "attorney-client privilege and AI tools",
+        "Warner v. Gilbarco",
+        "United States v. Heppner",
+        "AI work product doctrine",
+        "AI prompts discoverable",
+        "AI chat log retention",
+        "HIPAA AI retention",
+        "45 CFR 164.316",
+        "Michigan medical record retention",
+        "MCL 333.16213",
+        "ABA Formal Opinion 512",
+        "Kovel doctrine",
+        "generative AI policy for law firms",
+        "local LLM for law firms",
+        "HIPAA-ready AI",
+        "private AI that stays on-premises",
+        "verifiable workflows",
+        "Chainlink Runtime Environment",
+        "Metro Detroit"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-26-privilege-claim-ai-context-window#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does using an AI chatbot waive attorney-client privilege?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not automatically, but it can. In United States v. Heppner, the court found no privilege because the assistant was not an attorney and the vendor's terms permitted training on and sharing of the inputs. Where counsel directs the use and the platform contractually preserves confidentiality, the analysis is materially different."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between Warner v. Gilbarco and United States v. Heppner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Warner (E.D. Mich., Feb. 10, 2026) protected a self-represented plaintiff's AI-use materials as work product, holding that AI programs are \"tools, not persons.\" Heppner (S.D.N.Y., Feb. 17, 2026) denied both privilege and work product because the client acted without counsel's direction on a consumer platform whose terms destroyed confidentiality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should a law firm keep AI prompts and outputs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no single number. Accepted outputs belong on the matter and follow the matter's retention period; discarded drafts and chat histories should clear on a defined schedule; prompts should contain no more client information than the task requires. Legal holds suspend all of it, and every deletion should be logged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a local LLM protect privilege?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It removes the third-party vendor question, which is the fact that defeated the privilege claim in Heppner. On-premises inference means no vendor can train on, review, or retain the material. It does not cure poor handling by staff, and it does not make material privileged by itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Michigan require for medical record retention?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At least seven years from the date of service under MCL 333.16213(2)(a), and fifteen years for records in the category added by 2023 PA 62. Destroying a record less than seven years old requires written notice to the patient and their written authorization."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness",
+      "name": "Agentic (Agentic Portfolio X)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Professional website building, Chainlink Runtime Environment (CRE) workflow consulting, and local LLM devices for privacy-required businesses in Metro Detroit.",
+      "url": "https://agenticportfoliox.github.io/AgenticRVR",
+      "telephone": "(248) 313-8955",
+      "email": "valuerestoration@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir.",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#service",
+      "name": "Agentic Services",
+      "description": "Professional website building for established businesses stuck on landing pages, CRE (Chainlink Runtime Environment) consulting for verifiable, tamper-proof automation workflows, and local LLM device deployment so private AI stays on-premises for HIPAA, attorney-client privilege, and proprietary-data businesses.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness"
+      },
+      "serviceType": "AI privilege and retention practice review for law firms, healthcare practices, and proprietary-data businesses in Metro Detroit — auditing which AI tools touch client material, reading vendor terms for training use, retention windows, human review, and termination handling, drafting engagement-letter AI clauses with specific informed consent, building the six-artifact workfile that supports a privilege claim, writing four-sentence AI retention rules that comply with HIPAA documentation retention under 45 CFR 164.316(b)(2)(i) and Michigan medical record retention under MCL 333.16213, and deploying local LLM devices so that deletion, retention windows, and action logs can be verified on hardware the business controls, with consequential actions recorded as CRE (Chainlink Runtime Environment) verifiable workflows.",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Law firms",
+          "Healthcare practices",
+          "Compliance and risk officers",
+          "Professional services firms",
+          "Business owners and operators",
+          "Businesses with proprietary data"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Wayne County",
+        "Genesee County",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Service Categories",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Professional Website Building"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRE (Chainlink Runtime Environment) Workflow Consulting and Verifiable Records Architecture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Devices for Privacy-Required Businesses"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

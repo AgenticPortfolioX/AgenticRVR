@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-30-private-is-not-permissioned-ethical-wall-local-llm",
+      "headline": "Private Is Not Permissioned: The Ethical Wall Your Local LLM Doesn't Know About",
+      "description": "A local LLM keeps client data in your building, but it has no idea who is screened from which matter. Here is how a retrieval index becomes a second copy of your files with the permissions stripped out, and the four tests to run before you index anything.",
+      "author": {
+        "@type": "Organization",
+        "name": "Agentic",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Agentic (Renowned Value Restoration LLC)",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-30-private-is-not-permissioned-ethical-wall-local-llm"
+      },
+      "image": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-30-private-is-not-permissioned-ethical-wall-local-llm/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "Document-level access control for on-premises AI: why a local LLM device ends the third-party data problem without solving authorization, how a retrieval index becomes a second copy of a firm's corpus with the permissions stripped out, the mechanics of pre-filtering versus post-filtering in vector search (including pgvector's after-the-scan filtering and HNSW ef_search degradation), the three enforcement designs (per-user index, access list on each chunk, live check at query time), Michigan's definition of an ethical screen under MRPC 1.6(d), 1.10(a), and 1.10(b), the New York State Bar Association's 2026-10-23 guidance that firms must configure an AI system's data sources, retrieval, and access permissions to conform to an existing screen, HIPAA technical safeguards at 45 CFR 164.312(a)(1) access control, 164.312(a)(2)(i) unique user identification, 164.312(b) audit controls, and 45 CFR 164.502(b) minimum necessary, permission staleness windows, fail-closed ingestion, derived data inheritance across summaries, embeddings, and cached answers, and EchoLeak (CVE-2025-32711) as evidence that prompt injection is a read-path problem while exfiltration requires an outbound channel that on-premises egress control removes by default."
+      },
+      "keywords": [
+        "permission-aware retrieval",
+        "document access control for AI",
+        "ethical wall AI law firm",
+        "local LLM document permissions",
+        "on-premises AI access control",
+        "AI ethical wall law firm",
+        "vector index permission filtering",
+        "pre-filtering vs post-filtering RAG",
+        "pgvector filtered search",
+        "HNSW ef_search permissions",
+        "HIPAA access control AI assistant",
+        "45 CFR 164.312",
+        "45 CFR 164.502(b) minimum necessary",
+        "MRPC 1.10(b) screening",
+        "Michigan attorney-client confidentiality AI",
+        "NYSBA AI ethics guidelines 2026",
+        "EchoLeak CVE-2025-32711",
+        "fail-closed retrieval",
+        "local LLM for law firms",
+        "HIPAA-ready AI",
+        "private AI that stays on-premises",
+        "sovereign technology",
+        "verifiable workflows",
+        "Chainlink Runtime Environment",
+        "Metro Detroit"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-11-30-private-is-not-permissioned-ethical-wall-local-llm#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does a local LLM keep client documents confidential from staff?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. On-premises inference keeps data away from third-party vendors, which is a different problem. Unless the index carries permissions and filters by the requesting user, the device returns whatever matches, to whoever asked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an ethical wall in a law firm AI system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The same screen your conflicts process already requires, applied to the tool. Michigan MRPC 1.10(b) frames it as exclusion from participation, no share of the fee, and written notice to the tribunal. In an AI system the index knows the matter, the user, and the screen, and enforces it before content reaches the model."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should document permissions be filtered before or after vector search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before. Filtering after an approximate search destroys recall and pulls restricted content into memory, where a snippet can still surface."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does HIPAA require from an AI assistant that reads patient records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Access control limited to users with granted rights (164.312(a)(1)), unique user identification (164.312(a)(2)(i)), audit controls (164.312(b)), and minimum necessary limits (164.502(b)). A shared chat window fails the second outright."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should a firm re-sync permissions to the AI index?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As often as they change. Re-ingest on change where the document system emits events; otherwise set a reconciliation interval, document the staleness window, and name an owner."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness",
+      "name": "Agentic (Agentic Portfolio X)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Professional website building, Chainlink Runtime Environment (CRE) workflow consulting, and local LLM devices for privacy-required businesses in Metro Detroit.",
+      "url": "https://agenticportfoliox.github.io/AgenticRVR",
+      "telephone": "(248) 313-8955",
+      "email": "valuerestoration@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir.",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#service",
+      "name": "Agentic Services",
+      "description": "Professional website building for established businesses stuck on landing pages, CRE (Chainlink Runtime Environment) consulting for verifiable, tamper-proof automation workflows, and local LLM device deployment so private AI stays on-premises for HIPAA, attorney-client privilege, and proprietary-data businesses.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness"
+      },
+      "serviceType": "Permission-aware local LLM deployment for law firms, healthcare practices, and proprietary-data businesses in Metro Detroit — mapping matter-level access and ethical screens into a retrieval index, choosing between per-user indexes, per-chunk access lists, and query-time checks against the source system, configuring server-side identity filters that the model cannot widen, setting and documenting permission staleness windows, enforcing fail-closed ingestion, testing revocation, sharing, agent, and malformed-ACL paths before any client document is indexed, and recording retrieval events as CRE (Chainlink Runtime Environment) verifiable workflows so that enforcement can be proven after the fact rather than asserted.",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Law firms",
+          "Healthcare practices",
+          "Compliance and risk officers",
+          "Professional services firms",
+          "Business owners and operators",
+          "Businesses with proprietary data"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Wayne County",
+        "Genesee County",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Service Categories",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Professional Website Building"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRE (Chainlink Runtime Environment) Workflow Consulting and Verifiable Records Architecture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Devices for Privacy-Required Businesses"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

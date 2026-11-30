@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-11-30-private-is-not-permissioned-ethical-wall-local-llm",
+    "title": "Private Is Not Permissioned: The Ethical Wall Your Local LLM Doesn't Know About",
+    "date": "2026-11-30",
+    "description": "A local LLM keeps client data in your building, but it has no idea who is screened from which matter. Here is how a retrieval index becomes a second copy of your files with the permissions stripped out, and the four tests to run before you index anything.",
+    "category": "Agentic Workflows",
+    "author": "Agentic",
+    "tags": [],
+    "excerpt": "A local LLM keeps client data in your building, but it has no idea who is screened from which matter. Here is how a retrieval index becomes a second copy of your files with the permissions stripped out, and the four tests to run before you index anything.",
+    "image": "/blog/2026-11-30-private-is-not-permissioned-ethical-wall-local-llm/feature_image.png",
+    "path": "/blog/2026-11-30-private-is-not-permissioned-ethical-wall-local-llm/final.md",
+    "schema": "/blog/2026-11-30-private-is-not-permissioned-ethical-wall-local-llm/sdira_compliance_schema.json"
+  },
+  {
     "id": "2026-11-26-privilege-claim-ai-context-window",
     "title": "Tools, Not Persons: What a Privilege Claim Needs When the Assistant Isn't a Person",
     "date": "2026-11-26",

@@ -1,0 +1,214 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-03-internal-sale-what-buyer-needs-from-your-website",
+      "headline": "The Internal Sale: What Your Buyer Needs From Your Website",
+      "description": "Most of your evaluation happens in a room you are not in. Here is what the person selling you internally actually needs from your site: five questions, the artifacts that answer them, and a twenty-minute test you can run yourself.",
+      "author": {
+        "@type": "Organization",
+        "name": "Agentic",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Agentic (Renowned Value Restoration LLC)",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-03-internal-sale-what-buyer-needs-from-your-website"
+      },
+      "image": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-03-internal-sale-what-buyer-needs-from-your-website/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "The internal sale in a business website purchase: why the person who finds a vendor is usually not the person who approves the spend, Gartner's buying-group research showing six to ten stakeholders per purchase with only about 17% of purchase time spent with potential suppliers and roughly 27% spent in independent online research, the five questions every internal approval raises (who runs the business, what the work looks like, whether it fits the buyer's scale, what it will cost, and who else trusted them), why case pages with a constraint-action-result structure are forwardable while adjective-driven marketing copy is not, why deep links per service and per stakeholder function as targeted internal advocacy, BrightLocal's 2026 Consumer Search Behavior findings that clear and complete information (32%), reviews (30%), and clear pricing (29%) are the top three factors in choosing which local business to contact, that 75% of consumers decide within 30 minutes and 72% look at three or fewer businesses, the 73% of local searches that start on a mobile device, the 45% of consumers who used generative AI tools for local business recommendations, and a twenty-minute self-audit a business owner can run to test whether a site can survive an internal sale.",
+        "keywords": "internal sale, buying committee, champion enablement, landing page versus website, business website proof, case study page, clear pricing, local business website, professional web presence"
+      },
+      "keywords": [
+        "professional website builder Metro Detroit",
+        "professional web presence",
+        "landing page vs website",
+        "business website proof",
+        "website case studies",
+        "website pricing transparency",
+        "internal champion B2B",
+        "buying committee B2B",
+        "what should a business website include",
+        "local business website Oakland County",
+        "website for established business",
+        "small business website pages",
+        "BrightLocal Consumer Search Behavior 2026",
+        "Gartner buying group research",
+        "generative AI local business recommendations",
+        "Metro Detroit",
+        "Local LLM",
+        "verifiable workflows",
+        "Chainlink Runtime Environment",
+        "Future-proof your business"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-03-internal-sale-what-buyer-needs-from-your-website#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between a landing page and a website for a local business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A landing page has one audience, one offer, and one action. A website represents the whole business across several pages so a buyer can check who runs it, see the work, confirm coverage, and find a price. The first converts a click; the second supports a decision that involves other people."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should a business website include before a sales call?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Five things: named people and their roles, examples of completed work, the services and geography you actually cover, a starting price with what changes it, and checkable references or reviews. If a buyer cannot answer \"who are these people and what will this cost\" from the site, the call starts with a handicap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I put pricing on my business website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, at least a starting point. BrightLocal's 2026 research puts clear pricing among the top three factors in choosing which local business to contact. A published range also protects the person recommending you internally, who cannot defend a number she had to invent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many pages does a professional business website need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enough to answer the five questions a buyer's approval process raises, which usually means six to eight pages: home, about, one page per service, work or case examples, and contact. Twenty thin pages serve a buyer worse than six that each answer something specific."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I test whether my website can survive an internal sale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open it in a private window on your phone, search your business name, and try to answer five questions as a stranger: who runs it, what the work looks like, whether they work at your scale, what it costs, and who else trusted them. The first question you cannot answer from the page is the one costing you deals."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness",
+      "name": "Agentic (Agentic Portfolio X)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Professional website building, Chainlink Runtime Environment (CRE) workflow consulting, and local LLM devices for privacy-required businesses in Metro Detroit.",
+      "url": "https://agenticportfoliox.github.io/AgenticRVR",
+      "telephone": "(248) 313-8955",
+      "email": "valuerestoration@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir.",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#service",
+      "name": "Agentic Services",
+      "description": "Professional website building for established businesses stuck on landing pages, CRE (Chainlink Runtime Environment) consulting for verifiable, tamper-proof automation workflows, and local LLM device deployment so private AI stays on-premises for HIPAA, attorney-client privilege, and proprietary-data businesses.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness"
+      },
+      "serviceType": "Professional website building for established Metro Detroit businesses running on landing pages: the Digital Launchpad build at $1,500 one-time plus $100 per month managed hosting, covering an about page with named principals and licensure, one page per service, case pages written as constraint-action-result so a buyer can forward them to an owner or controller, published starting prices, and checkable references — the six to eight pages that answer the five questions an internal approval process raises, plus site structure and structured data that give AI answer engines specific facts to retrieve.",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Established local businesses",
+          "Contractors and trades",
+          "Professional services firms",
+          "Medical and dental practices",
+          "Law firms",
+          "Commercial real estate and property management",
+          "Business owners and operators"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Wayne County",
+        "Genesee County",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Service Categories",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Professional Website Building"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "1500",
+              "priceCurrency": "USD",
+              "description": "One-time website build; $100 per month managed hosting"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRE (Chainlink Runtime Environment) Workflow Consulting and Verifiable Records Architecture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Devices for Privacy-Required Businesses"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

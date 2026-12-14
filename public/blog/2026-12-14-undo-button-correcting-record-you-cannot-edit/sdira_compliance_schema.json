@@ -1,0 +1,215 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-14-undo-button-correcting-record-you-cannot-edit",
+      "headline": "The Undo Button: Correcting a Record You Cannot Edit",
+      "description": "Every operator asks the same question in the first design meeting: what if we get it wrong? Here is how a verified workflow answers it — four correction patterns, who signs them, and the field list a correction record has to carry.",
+      "author": {
+        "@type": "Organization",
+        "name": "Agentic",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Agentic (Renowned Value Restoration LLC)",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-14-undo-button-correcting-record-you-cannot-edit"
+      },
+      "image": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-14-undo-button-correcting-record-you-cannot-edit/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "Correcting an erroneous entry in an append-only verified workflow record: what immutability actually means (no in-place edits, but new entries may be appended), the four correction patterns (supersede, reverse with a compensating entry, void, and retire with a tombstone), why the original entry stays visible as evidence that a control worked, who is authorized to correct (named human requester plus second approver plus reason code plus authority reference, run through the same verified path rather than an administrator console), workflow version pinning and idempotency keys for re-runs and backfills, the stateless trigger-and-callback execution model of the Chainlink Runtime Environment, the European Data Protection Board's Guidelines 02/2025 version 2.0 adopted 7 July 2026 on processing personal data through blockchain technologies (erasure and objection rights complied with by design, transaction metadata and content in principle personal data possibly extending to encrypted and hashed data, guidance against registering clear, encrypted, or hashed data on chain, preference for permissioned networks), the tombstone pattern for retention schedules, the distinction between a transcription correction and a source correction where an oracle problem exists, rehearsing a correction path with cre workflow simulate, and the field list a correction record must carry.",
+        "keywords": "immutable audit trail correction, append-only ledger correction, compensating entry, superseding record, tombstone record, workflow version pinning, EDPB Guidelines 02/2025, hash personal data, data retention, Chainlink Runtime Environment"
+      },
+      "keywords": [
+        "correcting a blockchain record",
+        "immutable audit trail correction",
+        "append-only ledger correction",
+        "compensating entry",
+        "reversing entry",
+        "superseding record",
+        "tombstone record retention",
+        "verifiable workflows",
+        "verifiable workflow design",
+        "Chainlink Runtime Environment",
+        "Chainlink Runtime Environment consulting",
+        "CRE workflow automation Michigan",
+        "tamper-proof audit trail",
+        "EDPB Guidelines 02/2025 blockchain personal data",
+        "hash personal data GDPR",
+        "workflow version pinning",
+        "idempotency key business event",
+        "record correction authority approval",
+        "Metro Detroit",
+        "Local LLM",
+        "Future-proof your business"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-14-undo-button-correcting-record-you-cannot-edit#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can a blockchain record be edited or deleted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Entries are append-only, and an existing entry cannot be altered or removed. You correct a record by appending a new entry that supersedes, reverses, or voids the original; the original stays visible with a link to its correction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a compensating entry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A matching opposite entry that cancels the original's effect while both stay in the record. It is the accounting convention — reversals rather than erased ledger lines — and it is the right pattern when the original moved money, inventory, or a count that must be undone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a tombstone record?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small appended entry marking an off-chain payload as destroyed, with the date, the authority, and the reason. The proof that the record existed survives; the personal data does not. It is how a verified workflow satisfies a retention schedule without breaking the chain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a hash of personal data still be personal data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Under EDPB Guidelines 02/2025 version 2.0, adopted 7 July 2026, hashed data may still be personal data where the hash can be linked back to a person. Treat a record-level hash as personal data until you can show it cannot be re-identified."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should be allowed to correct a verified record?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not the workflow's own service identity. A correction should require a named human requester, a second approver, a reason code, and an authority reference, and it should run through the same verified path as the original so the correction carries its own proof."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness",
+      "name": "Agentic (Agentic Portfolio X)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Professional website building, Chainlink Runtime Environment (CRE) workflow consulting, and local LLM devices for privacy-required businesses in Metro Detroit.",
+      "url": "https://agenticportfoliox.github.io/AgenticRVR",
+      "telephone": "(248) 313-8955",
+      "email": "valuerestoration@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir.",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#service",
+      "name": "Agentic Services",
+      "description": "Professional website building for established businesses stuck on landing pages, CRE (Chainlink Runtime Environment) consulting for verifiable, tamper-proof automation workflows, and local LLM device deployment so private AI stays on-premises for HIPAA, attorney-client privilege, and proprietary-data businesses.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness"
+      },
+      "serviceType": "CRE (Chainlink Runtime Environment) workflow consulting and verifiable records architecture: workflow design on the trigger-and-callback model, triggers (cron, HTTP, EVM log), HTTP and confidential HTTP capabilities, EVM read and write with consensus, workflow version pinning, correction-path design (supersede, reverse, void, tombstone) with named requester and approver roles, and retention-aware record architecture so a verified workflow can both prove what happened and satisfy a schedule that requires deletion.",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Established local businesses",
+          "Contractors and trades",
+          "Professional services firms",
+          "Medical and dental practices",
+          "Law firms",
+          "Commercial real estate and property management",
+          "Business owners and operators"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Wayne County",
+        "Genesee County",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Service Categories",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Professional Website Building"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "1500",
+              "priceCurrency": "USD",
+              "description": "One-time website build; $100 per month managed hosting"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRE (Chainlink Runtime Environment) Workflow Consulting and Verifiable Records Architecture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Devices for Privacy-Required Businesses"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

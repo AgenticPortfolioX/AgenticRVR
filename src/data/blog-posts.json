@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-14-undo-button-correcting-record-you-cannot-edit",
+    "title": "The Undo Button: Correcting a Record You Cannot Edit",
+    "date": "2026-12-14",
+    "description": "Every operator asks the same question in the first design meeting: what if we get it wrong? Here is how a verified workflow answers it — four correction patterns, who signs them, and the field list a correction record has to carry.",
+    "category": "Agentic Workflows",
+    "author": "Agentic",
+    "tags": [],
+    "excerpt": "Every operator asks the same question in the first design meeting: what if we get it wrong? Here is how a verified workflow answers it — four correction patterns, who signs them, and the field list a correction record has to carry.",
+    "image": "/blog/2026-12-14-undo-button-correcting-record-you-cannot-edit/feature_image.png",
+    "path": "/blog/2026-12-14-undo-button-correcting-record-you-cannot-edit/final.md",
+    "schema": "/blog/2026-12-14-undo-button-correcting-record-you-cannot-edit/sdira_compliance_schema.json"
+  },
+  {
     "id": "2026-12-03-internal-sale-what-buyer-needs-from-your-website",
     "title": "The Internal Sale: What Your Buyer Needs From Your Website",
     "date": "2026-12-03",

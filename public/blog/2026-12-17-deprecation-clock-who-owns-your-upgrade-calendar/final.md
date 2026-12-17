@@ -19,7 +19,7 @@ OpenAI publishes its notice periods. Generally available models get at least six
 
 Anthropic promises at least 60 days for publicly released models, and its lifecycle table attaches a retirement date to every one of them. Claude Sonnet 4.5 was deprecated September 30, 2026 and retired November 30, 2026 — 61 days. Claude Opus 4.5 was deprecated November 23, 2026 and retires January 22, 2027.
 
-Google publishes "earliest possible" shutdown dates for Gemini models, and two generations of Gemini 2.5 came off the board on December 1, 2026.
+Google publishes "earliest possible" shutdown dates for Gemini models, and both Gemini 2.5 Pro and Gemini 2.5 Flash came off the board on December 1, 2026.
 
 The pattern holds across all three: the model has a date, the vendor announces it, and the replacement was chosen before you were consulted.
 

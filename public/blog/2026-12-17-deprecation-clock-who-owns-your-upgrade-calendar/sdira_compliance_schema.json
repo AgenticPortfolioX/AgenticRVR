@@ -1,0 +1,218 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-17-deprecation-clock-who-owns-your-upgrade-calendar",
+      "headline": "The Retirement Date You Didn't Pick: Who Owns Your AI's Upgrade Calendar",
+      "description": "OpenAI shut down GPT-5 and five sibling models on December 11, 2026. The date, the notice, and the replacement were decided somewhere else. That is the ownership question behind every rented model.",
+      "author": {
+        "@type": "Organization",
+        "name": "Agentic",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Agentic (Renowned Value Restoration LLC)",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-17-deprecation-clock-who-owns-your-upgrade-calendar"
+      },
+      "image": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-17-deprecation-clock-who-owns-your-upgrade-calendar/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "Vendor-set model deprecation and the AI upgrade calendar: OpenAI shut down GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 Pro, o3 and o3 Pro on December 11, 2026 with notice on June 11, 2026; OpenAI notice periods of at least six months for generally available models, three months for specialized variants and image models, and as little as two weeks for preview models; Anthropic's minimum 60 days' notice and 404 not_found_error on retired models; the retirement of the OpenAI Assistants API, Videos API, Evals API, reusable prompt objects and self-serve fine-tuning API, and the HTTP 410 responses on the fine-tuning endpoints; Anthropic's removal of temperature, top_p and top_k parameters in API version 2026-10-21 returning HTTP 400; automatic re-routing of retired Gemini models such as gemini-4-argon to gemini-4-carbon at Carbon rates and gemini-2.5-pro to gemini-3.8-flash; Azure automatic upgrade of gpt-4o 2024-05-13 deployments to gpt-5.1 at retirement on January 14, 2027; fine-tuned models following the shutdown schedule of their base model; the reproducibility problem for audits when a retired model can no longer be run; dedicated capacity for continued access after a shutdown date available by contacting OpenAI sales; local LLM devices whose weights are files under a licence permitting local use (Apache 2.0 for open-weight Qwen3 releases); and the open-weight lag behind the frontier measured by Epoch AI's Capabilities Index at about four months and eight points since January 2026 and by the Stanford AI Index 2026 at 3.3% as of March 2026.",
+        "keywords": "AI model deprecation, model retirement date, AI vendor lock-in, local LLM, sovereign technology, model upgrade calendar, fine-tuning API shutdown, Chainlink Runtime Environment"
+      },
+      "keywords": [
+        "AI model deprecation",
+        "AI model retirement dates",
+        "OpenAI deprecation policy",
+        "Anthropic model retirement",
+        "Gemini model shutdown",
+        "gpt-5 retired",
+        "gpt-4o retirement",
+        "fine-tuning API shutdown",
+        "fine-tuned model retirement",
+        "AI vendor lock-in",
+        "AI upgrade calendar",
+        "local LLM",
+        "local LLM for law firms",
+        "private AI that stays on-premises",
+        "HIPAA-ready AI",
+        "sovereign technology",
+        "on-premises AI Metro Detroit",
+        "private AI for small business",
+        "verifiable workflows",
+        "open-weight models lag behind frontier",
+        "Epoch Capabilities Index",
+        "Stanford AI Index 2026",
+        "Metro Detroit",
+        "Future-proof your business"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-17-deprecation-clock-who-owns-your-upgrade-calendar#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do AI vendors give notice before retiring a model?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but the window is theirs to set. OpenAI gives at least six months for generally available models, at least three months for specialized and image variants, and as little as two weeks for preview models. Anthropic promises at least 60 days for publicly released models. Google publishes earliest-possible shutdown dates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when a model is retired?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Requests fail. Anthropic returns a 404 not_found_error. Google has routed some retired models' requests automatically to a replacement at the replacement's rates, and Azure automatically upgrades some deployments at retirement. Either way, the model answering after the date is not the one you tested."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to a fine-tuned model when its base model is retired?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OpenAI's deprecations page says fine-tuned versions follow the same shutdown schedule as their underlying base model, and the self-serve fine-tuning API and dashboard shut down December 15, 2026. A fine-tune on a retired model is a file pointing at a model that no longer answers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far behind are open-weight models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Epoch AI's Capabilities Index puts the best open-weight models about four months behind frontier closed models since January 2026, an average of eight index points. Stanford's 2026 AI Index reported the top closed model ahead of the top open model by 3.3% as of March 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a vendor retire a local LLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The weights are files on hardware you own, released under a license that permits local use — Apache 2.0 for the open-weight Qwen3 releases. There is no shutdown date, no 404, and no auto-routing. The upgrade date is the date you choose."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness",
+      "name": "Agentic (Agentic Portfolio X)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Professional website building, Chainlink Runtime Environment (CRE) workflow consulting, and local LLM devices for privacy-required businesses in Metro Detroit.",
+      "url": "https://agenticportfoliox.github.io/AgenticRVR",
+      "telephone": "(248) 313-8955",
+      "email": "valuerestoration@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir.",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#service",
+      "name": "Agentic Services",
+      "description": "Local LLM devices for privacy-required businesses — private AI that stays on-premises for HIPAA-covered practices, law firms, and businesses with proprietary data — plus professional website building for established businesses stuck on landing pages and CRE (Chainlink Runtime Environment) consulting for verifiable, tamper-proof automation workflows.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness"
+      },
+      "serviceType": "Local LLM device deployment and support: sizing a local model to the workload, installing on-premises hardware that runs the model under a licence permitting local use, running the upgrade calendar on the practice's own schedule, re-validating workflows before a model change, and keeping data, model and upgrade decisions inside the practice.",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Established local businesses",
+          "Contractors and trades",
+          "Professional services firms",
+          "Medical and dental practices",
+          "Law firms",
+          "Commercial real estate and property management",
+          "Business owners and operators"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Wayne County",
+        "Genesee County",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Service Categories",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Professional Website Building"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "1500",
+              "priceCurrency": "USD",
+              "description": "One-time website build; $100 per month managed hosting"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRE (Chainlink Runtime Environment) Workflow Consulting and Verifiable Records Architecture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Devices for Privacy-Required Businesses"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

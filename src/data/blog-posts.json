@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-21-nobody-sells-you-the-seams",
+    "title": "Nobody Sells You the Seams: Where a Three-Layer Stack Actually Fails",
+    "date": "2026-12-21",
+    "description": "A website, a local LLM, and a verified workflow can each pass its own demo and still fail as a stack. The failures live in the four handoffs nobody's statement of work names.",
+    "category": "Agentic Workflows",
+    "author": "Agentic",
+    "tags": [],
+    "excerpt": "A website, a local LLM, and a verified workflow can each pass its own demo and still fail as a stack. The failures live in the four handoffs nobody's statement of work names.",
+    "image": "/blog/2026-12-21-nobody-sells-you-the-seams/feature_image.png",
+    "path": "/blog/2026-12-21-nobody-sells-you-the-seams/final.md",
+    "schema": "/blog/2026-12-21-nobody-sells-you-the-seams/sdira_compliance_schema.json"
+  },
+  {
     "id": "2026-12-17-deprecation-clock-who-owns-your-upgrade-calendar",
     "title": "The Retirement Date You Didn't Pick: Who Owns Your AI's Upgrade Calendar",
     "date": "2026-12-17",

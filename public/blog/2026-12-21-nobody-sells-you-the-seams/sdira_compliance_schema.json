@@ -1,0 +1,218 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-21-nobody-sells-you-the-seams",
+      "headline": "Nobody Sells You the Seams: Where a Three-Layer Stack Actually Fails",
+      "description": "A website, a local LLM, and a verified workflow can each pass its own demo and still fail as a stack. The failures live in the four handoffs nobody's statement of work names.",
+      "author": {
+        "@type": "Organization",
+        "name": "Agentic",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Agentic (Renowned Value Restoration LLC)",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-21-nobody-sells-you-the-seams"
+      },
+      "image": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-21-nobody-sells-you-the-seams/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "The integration seams between the three layers of a small-business stack (website, local LLM device, verified workflow): the intake seam from website form to model, the record seam from model output to a retrievable file, the verification seam from record to counterparty, and the change seam when one layer's update or a model retirement breaks the other two; a five-field handoff contract (trigger, payload, owner, failure path, reconciliation clock); Stripe's published webhook behaviour of retrying event delivery for up to three days with exponential backoff in live mode with visible failed events and an event deliveries tab showing the next retry; Stripe idempotency keys protecting against double-creation and being removed after at least 24 hours in API v1; the accepted-versus-processed gap that makes integrations fail silently; the Chainlink Runtime Environment (CRE) as an orchestration layer with workflow triggers on a cron schedule, an HTTP request or an onchain event, Go and TypeScript workflows, Capability DONs, independent execution by every node with results aggregated by Byzantine fault tolerant consensus, and local simulation in WebAssembly against live APIs before an approved deployment; the CRE Confidential HTTP capability executing requests inside a secure enclave, threshold-decrypting secrets through the Vault DON, making a single API call rather than one per node, and optionally AES-GCM encrypting the response body; and the limit that consensus proves agreement on a result rather than the correctness of the input.",
+        "keywords": "website to CRM handoff, integration seams, handoff contract, local LLM, Chainlink Runtime Environment, verifiable workflows, private AI that stays on-premises, silent integration failure"
+      },
+      "keywords": [
+        "website to CRM handoff",
+        "integration seam",
+        "business stack integration",
+        "handoff contract",
+        "lead handoff failure",
+        "silent integration failure",
+        "webhook retries",
+        "idempotency key",
+        "at-least-once delivery",
+        "reconciliation count",
+        "verifiable workflows",
+        "Chainlink Runtime Environment",
+        "CRE workflow",
+        "confidential HTTP",
+        "local LLM",
+        "local LLM for law firms",
+        "private AI that stays on-premises",
+        "HIPAA-ready AI",
+        "sovereign technology",
+        "on-premises AI Metro Detroit",
+        "private AI for small business",
+        "professional web presence",
+        "Metro Detroit",
+        "Future-proof your business"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-21-nobody-sells-you-the-seams#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a stack seam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The handoff between two layers of a business stack — the website form that should reach the AI system, the AI output that should become a record, the record that should reach a counterparty. Each layer can pass its own test while the handoff between them is broken, because no single vendor's test crosses the boundary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the handoff between a website and an AI system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Whoever is named in writing. In practice that is usually nobody: the web vendor's scope ends at the submission and the AI vendor's scope starts at the data it receives. A handoff contract names one person, the exact payload, the failure path, and a reconciliation count."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do integrations fail silently?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the sender's success signal only means the message was accepted. A 200 response, a \"sent\" email, or a queued job can all be logged as success while the receiver never processes the payload. Without a count at both ends, the failure leaves no error in either dashboard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you test a handoff?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send one real submission through the full path and follow it to a record with an ID and a timestamp. Then stop the receiving system on purpose and confirm a person sees the failure inside the retry window. Then reconcile a day's sent count against the received count."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a local LLM be part of a verifiable workflow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but the verification begins at the trigger. A CRE workflow can call an on-premises model through a capability and record the result under consensus, and confidential HTTP keeps credentials and the response inside a secure enclave rather than exposing them to every node. What it proves is that the result was agreed and recorded, not that the answer was right."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness",
+      "name": "Agentic (Agentic Portfolio X)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Professional website building, Chainlink Runtime Environment (CRE) workflow consulting, and local LLM devices for privacy-required businesses in Metro Detroit.",
+      "url": "https://agenticportfoliox.github.io/AgenticRVR",
+      "telephone": "(248) 313-8955",
+      "email": "valuerestoration@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir.",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#service",
+      "name": "Agentic Services",
+      "description": "Local LLM devices for privacy-required businesses — private AI that stays on-premises for HIPAA-covered practices, law firms, and businesses with proprietary data — plus professional website building for established businesses stuck on landing pages and CRE (Chainlink Runtime Environment) consulting for verifiable, tamper-proof automation workflows.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness"
+      },
+      "serviceType": "CRE (Chainlink Runtime Environment) workflow consulting for the handoffs between systems: naming the trigger, defining the payload and its data classes, running the workflow on a DON with consensus on every result, using confidential HTTP where the payload carries protected data, and leaving a reviewable change record so a handoff between a website, an on-premises model and a record has an owner.",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Established local businesses",
+          "Contractors and trades",
+          "Professional services firms",
+          "Medical and dental practices",
+          "Law firms",
+          "Commercial real estate and property management",
+          "Business owners and operators"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Wayne County",
+        "Genesee County",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Service Categories",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Professional Website Building"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "1500",
+              "priceCurrency": "USD",
+              "description": "One-time website build; $100 per month managed hosting"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRE (Chainlink Runtime Environment) Workflow Consulting and Verifiable Records Architecture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Devices for Privacy-Required Businesses"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

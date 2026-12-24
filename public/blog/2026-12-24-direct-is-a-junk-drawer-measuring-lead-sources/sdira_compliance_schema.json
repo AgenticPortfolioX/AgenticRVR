@@ -1,0 +1,220 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-24-direct-is-a-junk-drawer-measuring-lead-sources",
+      "headline": "Direct Is a Junk Drawer: Finding Out Where Your Leads Actually Came From",
+      "description": "Google's own definition of Direct traffic is a saved link or a typed URL, which is why the bucket swallows your truck lettering, your PDF proposals, and half your referrals. Here are the four counts you can actually resolve, and the six numbers worth putting on one page.",
+      "author": {
+        "@type": "Organization",
+        "name": "Agentic",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Agentic (Renowned Value Restoration LLC)",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-24-direct-is-a-junk-drawer-measuring-lead-sources"
+      },
+      "image": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-24-direct-is-a-junk-drawer-measuring-lead-sources/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "Website measurement for service businesses: why Google Analytics files unattributed traffic under Direct, the four mechanisms that strip a referrer (untagged links such as truck lettering, proposal PDFs and email signatures; in-app browsers, mail clients and cross-domain redirects; cookie consent and blocking, where behavioral modeling for consent mode requires at least 1,000 events per day with analytics_storage denied for seven days and 1,000 daily users sending granted events on seven of the previous 28 days; and AI assistant referrals), the four surfaces that can be resolved (Search Console queries with a rolling 16 months of data, Business Profile performance for calls and direction requests, site analytics with source and medium, and the intake conversation), counting phone calls with Business Profile call data, a tracking number consistent with Google's representation guidelines, or asking the caller how they heard about the business, Google's recommended lead generation event names (generate_lead, qualify_lead, disqualify_lead, working_lead, close_convert_lead) and the Lead acquisition report they populate, defining a qualified quote request in one sentence, the retention windows of each system (two or fourteen months of user-level and event-level data in a standard Analytics property, rolling 16 months in Search Console, a downloadable report in Business Profile), the AI Assistant channel group and ai-assistant medium that Google introduced on May 13, 2026 for traffic from ChatGPT, Gemini, DeepSeek, Copilot and Grok while counting AI Overviews and AI Mode clicks as Organic Search, and a one-page monthly report of six numbers.",
+        "keywords": "direct traffic, unattributed traffic, referral attribution, Google Analytics 4 default channel group, AI Assistant channel, ai-assistant medium, Search Console 16 months, GA4 data retention, generate_lead event, Lead acquisition report, consent mode behavioral modeling, Business Profile performance, call tracking number, qualified quote request, professional web presence"
+      },
+      "keywords": [
+        "direct traffic",
+        "unattributed traffic",
+        "lead source attribution",
+        "Google Analytics 4",
+        "default channel group",
+        "AI Assistant channel",
+        "ai-assistant medium",
+        "AI Overviews traffic",
+        "consent mode",
+        "behavioral modeling",
+        "generate_lead",
+        "qualify_lead",
+        "Lead acquisition report",
+        "Search Console",
+        "16 month data retention",
+        "GA4 data retention",
+        "Business Profile performance",
+        "call tracking number",
+        "qualified quote request",
+        "local SEO measurement",
+        "professional web presence",
+        "website conversion measurement",
+        "Metro Detroit",
+        "Local LLM",
+        "Sovereign technology",
+        "Future-proof your business"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-24-direct-is-a-junk-drawer-measuring-lead-sources#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is direct traffic in Google Analytics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google defines it as traffic from a saved link or a URL typed into the address bar. In practice the bucket also collects anything that arrives without a referrer: QR codes, links in PDFs and email signatures, in-app browsers, and redirects that strip the source. It means the source could not be identified, not that the visit came from typing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if a lead came from an AI assistant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Since May 13, 2026 Analytics assigns the medium ai-assistant and groups those sessions into an AI Assistant channel when the referrer matches ChatGPT, Gemini, DeepSeek, Copilot, or Grok. Clicks from Google's AI Overviews and AI Mode are counted as Organic Search instead, so check both places before you conclude the channel is empty."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my analytics data disappear after two months?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because that is the default retention for user-level and event-level data in a standard Analytics property, and the setting is limited to two or fourteen months. Key event data follows the same timer. Search Console keeps 16 months and Business Profile performance is a downloadable report, so exporting monthly into a file you own is the only way to keep a longer history."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which events should I use to count a lead?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use Google's recommended lead events rather than inventing names: generate_lead on submission, then qualify_lead, disqualify_lead, working_lead, and close_convert_lead as the office rules on it. Those exact names populate the Lead acquisition report; custom names leave it blank."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I see traffic from Google's AI Overviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not as AI traffic. Clicks from AI Overviews and AI Mode are reported inside Organic Search, according to Google's channel definitions. If you want to know what those visits are, read the query report for impressions and clicks on question-shaped searches and compare it with the Organic Search trend."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness",
+      "name": "Agentic (Agentic Portfolio X)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Professional website building, Chainlink Runtime Environment (CRE) workflow consulting, and local LLM devices for privacy-required businesses in Metro Detroit.",
+      "url": "https://agenticportfoliox.github.io/AgenticRVR",
+      "telephone": "(248) 313-8955",
+      "email": "valuerestoration@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir.",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#service",
+      "name": "Agentic Services",
+      "description": "Professional website building for established businesses stuck on landing pages — pages per service and county, a quote path that asks the qualifier, and measurement events named the way Google's reports already read them — plus local LLM devices for privacy-required businesses (private AI that stays on-premises for HIPAA-covered practices, law firms, and businesses with proprietary data) and CRE (Chainlink Runtime Environment) consulting for verifiable, tamper-proof automation workflows.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness"
+      },
+      "serviceType": "Professional website building with measurement built in: a search-query baseline from Search Console, Business Profile performance reporting, recommended lead generation events (generate_lead, qualify_lead, working_lead, close_convert_lead) wired to the quote form and the office's ruling, a qualified-quote definition in one sentence, and a monthly export into a spreadsheet the business owns so the numbers outlive any analytics retention window.",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Established local businesses",
+          "Contractors and trades",
+          "Professional services firms",
+          "Medical and dental practices",
+          "Law firms",
+          "Commercial real estate and property management",
+          "Business owners and operators"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Wayne County",
+        "Genesee County",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Service Categories",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Professional Website Building"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "1500",
+              "priceCurrency": "USD",
+              "description": "One-time website build; $100 per month managed hosting"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRE (Chainlink Runtime Environment) Workflow Consulting and Verifiable Records Architecture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Devices for Privacy-Required Businesses"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

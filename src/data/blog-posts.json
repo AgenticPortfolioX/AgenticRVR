@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-28-prove-the-fact-not-the-file-attestations",
+    "title": "Prove the Fact, Not the File: What a Certificate of Insurance Actually Attests",
+    "date": "2026-12-28",
+    "description": "The certificate of insurance in your vendor folder says on its own face that it confers no rights and does not amend the policy. What a document can attest, what a signature can, and how a claim with a number and a date in it gets proven without the file changing hands.",
+    "category": "Agentic Workflows",
+    "author": "Agentic",
+    "tags": [],
+    "excerpt": "The certificate of insurance in your vendor folder says on its own face that it confers no rights and does not amend the policy. What a document can attest, what a signature can, and how a claim with a number and a date in it gets proven without the file changing hands.",
+    "image": "/blog/2026-12-28-prove-the-fact-not-the-file-attestations/feature_image.png",
+    "path": "/blog/2026-12-28-prove-the-fact-not-the-file-attestations/final.md",
+    "schema": "/blog/2026-12-28-prove-the-fact-not-the-file-attestations/sdira_compliance_schema.json"
+  },
+  {
     "id": "2026-12-24-direct-is-a-junk-drawer-measuring-lead-sources",
     "title": "Direct Is a Junk Drawer: Finding Out Where Your Leads Actually Came From",
     "date": "2026-12-24",

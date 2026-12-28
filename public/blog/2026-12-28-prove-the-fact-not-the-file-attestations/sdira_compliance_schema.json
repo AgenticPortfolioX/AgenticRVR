@@ -1,0 +1,224 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-28-prove-the-fact-not-the-file-attestations",
+      "headline": "Prove the Fact, Not the File: What a Certificate of Insurance Actually Attests",
+      "description": "The certificate of insurance in your vendor folder says on its own face that it confers no rights and does not amend the policy. What a document can attest, what a signature can, and how a claim with a number and a date in it gets proven without the file changing hands.",
+      "author": {
+        "@type": "Organization",
+        "name": "Agentic",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Agentic (Renowned Value Restoration LLC)",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-28-prove-the-fact-not-the-file-attestations"
+      },
+      "image": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-28-prove-the-fact-not-the-file-attestations/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "Attestations versus documents in business verification: the ACORD 25 certificate of liability insurance states in its own header that it is issued as a matter of information only, confers no rights upon the certificate holder, does not amend, extend or alter the coverage afforded by the policies, and does not constitute a contract between the insurer, producer and holder, with a footnote that limits shown may have been reduced by paid claims and that additional insured status requires the policy to carry the endorsement; the three-party model standardized in the W3C Verifiable Credentials Data Model v2.0 (Recommendation, 15 May 2025) of issuer, holder and verifier, where a verifier checks a signature against an issuer's published key rather than calling the issuer; selective disclosure as defined in RFC 9901 (Selective Disclosure for JSON Web Tokens, November 2025), where an issuer signs a token containing many claims and the holder reveals only the claim that was asked for; writing the question as a predicate with a number and a date (general liability coverage in force, at least one million dollars per occurrence, through 30 April 2027); the Chainlink Runtime Environment workflow model of a trigger plus a callback running on a decentralized oracle network, with time-based, HTTP and onchain log triggers re-checking a claim on a schedule, on request or on a contract event; anchoring a digest of the claim with the issuer identifier, timestamp and expiration rather than the underlying record; the limits of the approach, where a signed false claim is signed evidence of a lie, revocation depends on the issuer publishing a status list, and the ACORD form has been stable since 1988; the EU Digital Identity Regulation requirement that member states make a digital identity wallet available to every citizen, resident and business by the end of 2026; and NIST SP 800-63-4 Digital Identity Guidelines, final 31 July 2025.",
+        "keywords": "ACORD 25, certificate of liability insurance, certificate of insurance verification, verifiable credential, W3C Verifiable Credentials Data Model 2.0, issuer holder verifier, selective disclosure, SD-JWT, RFC 9901, attestation, Chainlink Runtime Environment, CRE workflow, time-based trigger, HTTP trigger, log trigger, onchain anchor, digest and timestamp, additional insured endorsement, compliance without document sharing, HIPAA-ready AI, private AI, Local LLM, sovereign technology, Metro Detroit"
+      },
+      "keywords": [
+        "ACORD 25",
+        "certificate of liability insurance",
+        "certificate of insurance verification",
+        "confers no rights upon the certificate holder",
+        "additional insured endorsement",
+        "verifiable credential",
+        "W3C Verifiable Credentials Data Model 2.0",
+        "issuer holder verifier",
+        "selective disclosure",
+        "SD-JWT",
+        "RFC 9901",
+        "attestation",
+        "signed claim",
+        "Chainlink Runtime Environment",
+        "CRE workflow",
+        "time-based trigger",
+        "HTTP trigger",
+        "onchain log trigger",
+        "oracle network consensus",
+        "onchain anchor",
+        "digest and timestamp",
+        "prove compliance without sharing documents",
+        "EU Digital Identity Wallet",
+        "NIST SP 800-63-4",
+        "verifiable workflows",
+        "private AI that stays on-premises",
+        "Local LLM",
+        "sovereign technology",
+        "Future-proof your business",
+        "Metro Detroit"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-28-prove-the-fact-not-the-file-attestations#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does a certificate of insurance prove that coverage exists?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The ACORD 25 states on its face that it is issued as a matter of information only, confers no rights on the holder, and does not amend, extend or alter the coverage in the policies below. It also warns that limits shown may have been reduced by paid claims. Treat it as a note that someone believed something on a date, and confirm with the carrier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does \"confers no rights upon the certificate holder\" mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It means the page does not give you a contractual claim against the policy. If you are named as an additional insured, that only exists if the policy carries the endorsement — the form says so in bold. Rights come from the policy and the endorsement, not the certificate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a verifiable credential in plain terms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A claim that an identified issuer signed, so a third party can check who said it without calling the issuer. The W3C's second version of the data model became a Recommendation on 15 May 2025 and describes three roles: issuer, holder, verifier. Change the claim and the signature fails."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is selective disclosure and why does it matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A structure where the issuer signs a set of claims and the holder reveals only the ones asked for, standardized in RFC 9901 in November 2025. It matters because the question is usually a single sentence with a number in it, and answering it should not require handing over payroll, claims history or a personnel file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a business do this today without a blockchain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A signed claim, a stable URL and a record of the digest and time cover most of it. The Chainlink Runtime Environment is how you get a schedule, agreement across independent nodes and a timestamp when the claim has to be re-checked without a person remembering to do it."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness",
+      "name": "Agentic (Agentic Portfolio X)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Professional website building, Chainlink Runtime Environment (CRE) workflow consulting, and local LLM devices for privacy-required businesses in Metro Detroit.",
+      "url": "https://agenticportfoliox.github.io/AgenticRVR",
+      "telephone": "(248) 313-8955",
+      "email": "valuerestoration@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir.",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#service",
+      "name": "Agentic Services",
+      "description": "CRE (Chainlink Runtime Environment) workflow consulting for verifiable, tamper-proof automation — workflows built as a trigger plus a callback, where a claim is observed on a schedule or on request, agreed across a decentralized oracle network, and anchored as a digest with an issuer identifier and a timestamp — alongside professional website building for established businesses stuck on landing pages and local LLM devices for privacy-required businesses, where private AI that stays on-premises serves HIPAA-covered practices, law firms and businesses with proprietary data.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness"
+      },
+      "serviceType": "Attestation and verifiable workflow design: stating a claim as a predicate with a number and a date, agreeing the issuer and the issuer's published key, selecting the claims a verifier is entitled to see, wiring a Chainlink Runtime Environment workflow (time-based, HTTP or onchain log trigger) to re-check the claim and anchor a digest with a timestamp, and keeping the underlying record with the party that owns it.",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Established local businesses",
+          "Contractors and trades",
+          "Professional services firms",
+          "Medical and dental practices",
+          "Law firms",
+          "Property managers and commercial real estate",
+          "Business owners and operators"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Wayne County",
+        "Genesee County",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Service Categories",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRE (Chainlink Runtime Environment) Workflow Consulting and Verifiable Records Architecture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Professional Website Building"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "1500",
+              "priceCurrency": "USD",
+              "description": "One-time website build; $100 per month managed hosting"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Devices for Privacy-Required Businesses"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

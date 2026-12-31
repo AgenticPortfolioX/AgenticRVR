@@ -1,0 +1,226 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-31-ninety-seven-percent-approved-human-review",
+      "headline": "Ninety-Seven Percent Approved: Measuring the Human Review Step Nobody Audits",
+      "description": "Users approve 93 to 97% of AI permission prompts, and human reviewers caught 13.6% of planted dangerous commands in a vendor study. Colorado's definition of meaningful human review takes effect January 1. Here is how to count whether your approval step changes anything.",
+      "author": {
+        "@type": "Organization",
+        "name": "Agentic",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Agentic (Renowned Value Restoration LLC)",
+        "url": "https://agenticportfoliox.github.io/AgenticRVR"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-31-ninety-seven-percent-approved-human-review"
+      },
+      "image": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-31-ninety-seven-percent-approved-human-review/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "Approval fatigue and the measurement of human oversight of AI: Anthropic reports that users accept 93% of Claude Code permission prompts, and a vendor figure quoted in the arXiv preprint 2612.36092 (22 December 2026) puts the approval rate at 97%, while the same preprint's analysis of 88,787 tasks and 1,142,417 tool calls in 10,322 real sessions found 96.5% of 12,693 inferred file-edit requests carried no refusal marker and the median request waited 10.4 seconds; in an Anthropic tester study of 1,053 paid testers, human review caught 13.6% of planted dangerous commands against 89% for its classifier, with the human catch rate falling from about 17% to about 5% after fifty prior prompts; of 437 typed refusals in the preprint, 64% changed the agent's approach, scope or sequence, 5% mentioned a danger, 88% stated a requirement the reviewer had not given before and the next action followed the text in 86% of cases, leading to the conclusion that a permission request is also an occasion to specify the work; Colorado SB 26-189 (signed 14 May 2026, applying to consequential decisions made on or after 1 January 2027) defines meaningful human review in section 6-1-1701(15) as review by a designated individual with authority to approve, modify or override who considers relevant available primary evidence, is trained to conduct the review, does not default to the system output, and has access to sufficient information about the output's intended use, material limitations, input categories and principal factors, with section 6-1-1708 exempting HIPAA covered entities except for employment decisions; EU AI Act Article 14 requires oversight measures enabling staff to remain aware of automation bias and to disregard, override or reverse output or stop the system, with applicability deferred by the Digital Omnibus, Regulation (EU) 2026/1744, to 2 December 2027 for stand-alone high-risk systems and 2 August 2028 for embedded ones; Johnson v. Dunn, 792 F. Supp. 3d 1241 (N.D. Ala. 23 July 2025), where three attorneys were publicly reprimanded, disqualified and referred to the state bar for filings containing invented citations, one court finding a partner simply assumed the truth of the draft and assumed someone else would check; and the five-step audit published in Business Horizons in November 2026 (When the gate is a rubber stamp), which holds that a high approval rate is not evidence of oversight, that a rubber stamp is defined by what the reviewer does with the case, and that gates should be instrumented, read, tested with seeded errors and acted on, with review time varying by case difficulty and wrongful rejections counted alongside missed errors.",
+        "keywords": "approval fatigue, human in the loop, meaningful human review, Colorado SB 26-189, section 6-1-1701(15), 6-1-1708 HIPAA covered entity exemption, EU AI Act Article 14, automation bias, Digital Omnibus Regulation (EU) 2026/1744, GDPR Article 22, seeded error testing, rubber stamp approval, human oversight measurement, AI reviewer job description, Johnson v. Dunn, local LLM device, private AI that stays on-premises, HIPAA-ready AI, sovereign technology, verifiable workflows, Metro Detroit"
+      },
+      "keywords": [
+        "approval fatigue",
+        "human in the loop",
+        "meaningful human review",
+        "meaningful human review definition",
+        "Colorado SB 26-189",
+        "section 6-1-1701(15)",
+        "consequential decision",
+        "EU AI Act Article 14",
+        "automation bias",
+        "Digital Omnibus",
+        "Regulation (EU) 2026/1744",
+        "GDPR Article 22",
+        "human oversight of AI",
+        "AI approval prompts",
+        "97% approved",
+        "13.6% of dangerous commands",
+        "seeded error testing",
+        "test human oversight",
+        "review time variance",
+        "override rate",
+        "rubber stamp approval",
+        "AI reviewer job description",
+        "Johnson v. Dunn",
+        "AI hallucinated citations sanctions",
+        "review record provenance",
+        "Local LLM device",
+        "private AI that stays on-premises",
+        "HIPAA-ready AI",
+        "sovereign technology",
+        "verifiable workflows",
+        "Future-proof your business",
+        "Metro Detroit"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/blog/2026-12-31-ninety-seven-percent-approved-human-review#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is \"meaningful human review\" in plain terms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A designated person with real authority to approve, change or reverse the decision, who looks at the primary evidence rather than a summary, has been trained to do the review, does not default to whatever the system proposed, and understands enough about the output to know what it cannot do. Colorado wrote that into law in SB 26-189, effective 1 January 2027."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a high approval rate a sign my reviewers are rubber-stamping?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and that is the trap. A reviewer watching a system that is right 98 times in 100 should approve 98 of them. Two reviewers can share that rate with opposite gates. Test what the reviewer does with the case instead: does review time vary with difficulty, and do they catch a seeded error?"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I test whether my approval step works?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seed errors. Put three wrong recommendations into the queue each month, unannounced, and count how many the reviewer catches. Then ask for a first judgment before the recommendation is shown, and log refusal rate, time to decide and overrides by case type."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the Colorado definition apply to a Michigan business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It binds decisions made in Colorado on or after 1 January 2027, so not directly. It matters because it is the first statute to write the definition down, which makes it the one vendors, auditors and insurers will point at when they describe a review feature."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where should the review record be kept?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Where the work already is: on hardware you own. The record needs what the reviewer was shown, the version of the model or document, the time and what changed. Keeping it beside the source document in a local system is the shortest path to a record you can still produce in two years."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness",
+      "name": "Agentic (Agentic Portfolio X)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Professional website building, Chainlink Runtime Environment (CRE) workflow consulting, and local LLM devices for privacy-required businesses in Metro Detroit.",
+      "url": "https://agenticportfoliox.github.io/AgenticRVR",
+      "telephone": "(248) 313-8955",
+      "email": "valuerestoration@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir.",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agenticportfoliox.github.io/AgenticRVR/#service",
+      "name": "Agentic Services",
+      "description": "Local LLM devices for privacy-required businesses — on-premises AI that keeps the document a reviewer reads, the model that drafted the recommendation and the log of what the reviewer saw on hardware the business owns — alongside professional website building for established businesses stuck on landing pages and CRE (Chainlink Runtime Environment) workflow consulting for verifiable, tamper-proof automation where a record of what was reviewed is anchored with a timestamp rather than kept in a vendor's tenant.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://agenticportfoliox.github.io/AgenticRVR/#localbusiness"
+      },
+      "serviceType": "Human oversight design for AI-assisted work: naming the reviewer and the decisions that require them, putting primary evidence on the screen, instrumenting the approval gate so it records what was shown and what changed and how long it took, seeded-error testing of the gate, and keeping the review record and the source document on hardware the business owns.",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Established local businesses",
+          "Medical and dental practices",
+          "Law firms",
+          "Professional services firms",
+          "Contractors and trades",
+          "Property managers and commercial real estate",
+          "Business owners and operators"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Wayne County",
+        "Genesee County",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Service Categories",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Devices for Privacy-Required Businesses"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRE (Chainlink Runtime Environment) Workflow Consulting and Verifiable Records Architecture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Professional Website Building"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "1500",
+              "priceCurrency": "USD",
+              "description": "One-time website build; $100 per month managed hosting"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

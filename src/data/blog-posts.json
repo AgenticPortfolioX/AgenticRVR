@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-31-ninety-seven-percent-approved-human-review",
+    "title": "Ninety-Seven Percent Approved: Measuring the Human Review Step Nobody Audits",
+    "date": "2026-12-31",
+    "description": "Users approve 93 to 97% of AI permission prompts, and human reviewers caught 13.6% of planted dangerous commands in a vendor study. Colorado's definition of meaningful human review takes effect January 1. Here is how to count whether your approval step changes anything.",
+    "category": "Agentic Workflows",
+    "author": "Agentic",
+    "tags": [],
+    "excerpt": "Users approve 93 to 97% of AI permission prompts, and human reviewers caught 13.6% of planted dangerous commands in a vendor study. Colorado's definition of meaningful human review takes effect January 1. Here is how to count whether your approval step changes anything.",
+    "image": "/blog/2026-12-31-ninety-seven-percent-approved-human-review/feature_image.png",
+    "path": "/blog/2026-12-31-ninety-seven-percent-approved-human-review/final.md",
+    "schema": "/blog/2026-12-31-ninety-seven-percent-approved-human-review/sdira_compliance_schema.json"
+  },
+  {
     "id": "2026-12-28-prove-the-fact-not-the-file-attestations",
     "title": "Prove the Fact, Not the File: What a Certificate of Insurance Actually Attests",
     "date": "2026-12-28",
